@@ -1,0 +1,40 @@
+{
+  "name": "town-coffee-jaipur",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --turbopack",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint src",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@portabletext/react": "^3.2.2",
+    "@sanity/image-url": "^1.2.0",
+    "clsx": "^2.1.1",
+    "framer-motion": "^12.6.0",
+    "gsap": "^3.15.1",
+    "lenis": "^1.3.30",
+    "lucide-react": "^0.511.0",
+    "next": "^16.1.6",
+    "next-sanity": "^11.0.0",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3",
+    "sanity": "^5.29.0",
+    "styled-components": "^6.7.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.0",
+    "@types/node": "^22.13.10",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "eslint": "^9.22.0",
+    "eslint-config-next": "^16.1.6",
+    "ffmpeg-static": "^5.3.0",
+    "playwright": "^1.51.1",
+    "tailwindcss": "^4.1.0",
+    "typescript": "^5.8.2"
+  }
+}
